@@ -1,0 +1,48 @@
+KeyCam privacy notice (preview version)
+
+What KeyCam processes
+KeyCam uses your camera picture to find your face, hands and outline, so it can
+remove the background and place effects.
+
+Where it happens
+Everything runs on your own PC. KeyCam does not send your video, pictures or face
+measurements to us or to anyone else, and it does not identify who you are.
+
+What is stored on your PC
+- Your settings, scenes, backgrounds, stickers and 3D model, in %LOCALAPPDATA%\KeyCam
+- Error logs of the last three runs, without pictures, in the same folder
+- Recordings, only when you press Record. They are written to your Downloads folder
+  while you record. The microphone is used only while you
+  record, and only if "Record my voice too" is on
+- A problem report, only when you ask for one. It is saved in your Downloads folder
+  and not sent. It holds the error logs, your graphics card and your settings, no pictures
+The empty-room picture is kept in memory and is gone when you close KeyCam.
+Face measurements are used for the current picture only and are never saved.
+
+The window
+Microsoft Edge (or Google Chrome) draws the KeyCam window, in a profile of its own.
+KeyCam switches off its background services, sync and update downloads there, and the
+window may only load files from KeyCam itself. Microsoft or Google may still collect
+diagnostic data under their own privacy terms and your Windows settings.
+
+Hiding
+"Hide me" removes you from the picture at once. With a blurred or real room, other
+apps get a plain card. Before the AI has found you, they get no camera picture either.
+
+Updates
+If "Tell me when a new version is out" is on, KeyCam asks GitHub for the newest
+version number when it starts. GitHub sees your IP address, as with any website.
+Nothing about you or your camera is sent. You can turn this off in Settings.
+
+Other apps
+Apps in which you choose the KeyCam camera receive the finished picture. Their own
+privacy rules apply to it.
+
+Your stickers and 3D models
+Use only pictures and models that you have the right to use.
+
+Delete your data
+Uninstall KeyCam and tick "Also delete my settings, scenes and pictures", or delete
+the folder %LOCALAPPDATA%\KeyCam yourself. Recordings stay in your Downloads folder.
+
+Contact: https://github.com/MajTechs/keycam-sdk/issues
